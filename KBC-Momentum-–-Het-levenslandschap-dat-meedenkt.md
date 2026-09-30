@@ -18,21 +18,23 @@ Daarnaast ziet de klant zelf geen overzicht van zijn eigen situatie. Polissen, r
 
 De challenge vraagt dus twee dingen tegelijk: KBC moet de klant begrijpen op het juiste moment, en dat moet werken voor meer dan 2,3 miljoen klanten zonder dat iemand elk dossier manueel opvolgt.
 
-## De oplossing: het levenslandschap
+# Onze oplossing
 
-Het hoofdscherm van KBC Mobile wordt een handgetekend landschap van het leven van de klant. Elk element staat voor een levensdomein: het huis, het gezin, de auto, een paraplu voor bescherming, een boom voor sparen en beleggen, een zon voor gezondheid, een tent voor reizen.
+**KBC** Momentum geeft de klant een **persoonlijk levenslandschap** in **KBC** Mobile: een getekende wereld met een huis, een gezin, een auto, een spaarboom en een paraplu voor bescherming. In één oogopslag ziet de klant wat goed geregeld is, waar er nog een gat zit en welk nieuw moment eraan komt.
 
-_Stijlreferentie voor het hoofdscherm. In de demo tonen we het landschap van Tom en Lien met een gestippeld vierde figuurtje._
+Achter dat landschap zit een slimme motor. Die herkent een levensmoment al **maanden op voorhand**, op basis van kleine aanwijzingen: een aankoop in een babywinkel, een inschrijving bij een kinderopvang, een vraag aan de eigen AI-assistent. Eén aanwijzing zegt weinig, maar samen vormen ze een duidelijk beeld.
 
-Elk element toont in één oogopslag hoe het ervoor staat:
+## Hoe het werkt, in 3 stappen
 
--   **Vinkje:** dit domein is goed geregeld bij KBC, bijvoorbeeld het huis met woonkrediet en woonverzekering.
--   **Vraagteken:** hier ziet Kate een gat of een kans, bijvoorbeeld geen rechtsbijstand.
--   **Gestippelde figuur die verschijnt:** een nieuw levensmoment is op komst. In de demo is dat een klein vierde figuurtje naast Tom en Lien, met een zachte gloed errond.
+1. **Herkennen.** Elke aanwijzing verhoogt een score voor een levensmoment, bijvoorbeeld *gezinsuitbreiding*. **KBC** gebruikt enkel bronnen waarvoor de klant toestemming gaf.
+2. **Eerst vragen.** Bij 70% verschijnt er een klein, gestippeld figuurtje in het landschap. Kate, de digitale assistent van **KBC**, vraagt voorzichtig: **Klopt het dat jullie gezin groter wordt?** Ze verkoopt niets zonder bevestiging.
+3. **Alles regelen.** Zegt de klant *ja*, dan krijgt hij één overzichtelijk plan: het kindje meeverzekeren, een spaarrekening voor het kind openen, het Groeipakket aanvragen. Met één tik voert Kate alles automatisch uit, zonder formulieren en zonder wachten.
 
-Onderaan staat de balk "Vraag het je wereld" met chips per domein (Je woning, Je gezin, Rechtsbijstand, Op reis, Hospitalisatie). Tikt de klant op een element of chip, dan opent Kate met uitleg en concrete voorstellen voor dat domein.
+## Wat KBC ermee wint
 
-Het landschap is dus tegelijk het overzicht voor de klant en de plek waar Kate proactief meedenkt. Personalisatie wordt zichtbaar in plaats van een onzichtbaar algoritme.
+- **Eerder bij de klant.** **KBC** helpt op het moment dat het ertoe doet, niet achteraf.
+- **Werkt voor 2,3 miljoen klanten.** Het systeem draait automatisch voor iedereen. Een adviseur komt er alleen bij voor complexe vragen.
+- **Vertrouwen staat centraal.** De klant kiest zelf welke gegevens meespelen, ziet altijd waarom Kate iets voorstelt en kan met één tik zeggen: **Dit klopt niet, wis het.**
 
 ## Demo-scenario: Tom en Lien verwachten een kindje
 
