@@ -1,7 +1,3 @@
-# KBC Momentum – Het levenslandschap dat meedenkt
-
-Sep 30, 2026 · @Tim
-
 ## Samenvatting
 
 KBC Momentum toont elke klant zijn leven als een getekend landschap in KBC Mobile, en ziet zelf welk nieuw levensmoment eraan komt. De app hoeft de klant daarvoor niets te vragen: signalen uit de KBC-rekening, Doccle, geofencing en de eigen AI-assistent van de klant bouwen samen een score op per levensmoment.
